@@ -23,7 +23,7 @@ Object.assign(baseApp.computed,{
  commandResults(){const q=this.commandQuery.trim().toLocaleLowerCase('ru');return this.nav.filter(n=>!q||(n.title+' '+(n.id==='workspace'?'Ирина профиль заметки шаги':'' )).toLocaleLowerCase('ru').includes(q));}
 });
 Object.assign(baseApp.methods,{
- navIcon(id){return {workspace:'user',overview:'grid',competitors:'users',prices:'chart',instagram:'camera',channels:'layers',strategy:'spark',model:'wallet',next:'checklist',sources:'book'}[id]||'grid';},
+ navIcon(id){return {workspace:'user',overview:'grid',competitors:'users',prices:'chart',instagram:'camera',channels:'layers',strategy:'spark',model:'wallet',sources:'book'}[id]||'grid';},
  goTo(id){this.profileOpen=false;const el=document.getElementById(id);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});this.active=id;}},
  goTop(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});},
  toggleTheme(){this.theme=this.theme==='light'?'dark':'light';},
